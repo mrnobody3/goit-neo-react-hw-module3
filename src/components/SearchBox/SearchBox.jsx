@@ -1,5 +1,5 @@
-import clsx from "clsx";
-import css from "./SearchBox.module.css";
+import clsx from 'clsx';
+import css from './SearchBox.module.css';
 
 const SearchBox = ({ value, onFilter }) => {
   return (
@@ -8,7 +8,7 @@ const SearchBox = ({ value, onFilter }) => {
       <input
         type="text"
         value={value}
-        onChange={(e) => onFilter(e.target.value)}
+        onChange={e => onFilter(e.target.value)}
       />
     </div>
   );
